@@ -83,14 +83,14 @@ __metadata:
   linkType: hard
 
 "@types/express-serve-static-core@npm:^5.0.0":
-  version: 5.1.4
-  resolution: "@types/express-serve-static-core@npm:5.1.4"
+  version: 5.1.5
+  resolution: "@types/express-serve-static-core@npm:5.1.5"
   dependencies:
     "@types/node": "npm:*"
     "@types/qs": "npm:*"
     "@types/range-parser": "npm:*"
     "@types/send": "npm:*"
-  checksum: 10/1c10c6c396703f6680ca0a4d472be84568a6ef4a6e7404d1ed4a21420c5957602b406090e24082b8e7244c61c5f5f99c96d3736e9c1f6a0e5c09a7640d2992e1
+  checksum: 10/b419a2b7c978351bbb6821c38ae658ec83e93ffcc4d9c202f3398e91c6121735eaf6f9cc4db8c0fd0d921534a984ff63357160a7a88fdcc5f98be7280009a6df
   languageName: node
   linkType: hard
 
