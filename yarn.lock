@@ -231,15 +231,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"compromise@npm:14.21.0":
-  version: 14.21.0
-  resolution: "compromise@npm:14.21.0"
+"compromise@npm:14.22.0":
+  version: 14.22.0
+  resolution: "compromise@npm:14.22.0"
   dependencies:
-    efrt: "npm:2.9.0"
+    efrt: "npm:2.9.1"
     suffix-thumb: "npm:6.1.0"
   bin:
     compromise: ./bin/compromise.js
-  checksum: 10/6fcd7cff9b76195818bab8d6cbc8f09bd46a4d32967ebaad9e2806aada70aa068ecdb8b791749801b85db028ccf2e103750bae7715e8ee9643f25f0226a817d6
+  checksum: 10/cdcdbf34c90c37c0efe39300396d5a2a474d4ec594b6eccddd29d3d990e6bdc119549a835490cdca86227da927425dc3a5b9f99fcafb7a2107e457e981d38756
   languageName: node
   linkType: hard
 
@@ -308,10 +308,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"efrt@npm:2.9.0":
-  version: 2.9.0
-  resolution: "efrt@npm:2.9.0"
-  checksum: 10/10735d0fdfb7e7937ca0eb1dab2e13df4f2978108b6d61b74d00626c95b57c4acc3e89262ea8e807698d876f9e8f5255bceea32f99e80308b4abe69a28b7a6d1
+"efrt@npm:2.9.1":
+  version: 2.9.1
+  resolution: "efrt@npm:2.9.1"
+  checksum: 10/a196d51caa0618bce65cc93b44aae68d50ce1452a8d000dd9999961ab0896e19372b6e3bed5325d65c45304a4ec366615fae60008eafef1cc97d29a855b4aab2
   languageName: node
   linkType: hard
 
@@ -634,7 +634,7 @@ __metadata:
     "@types/express": "npm:5.0.6"
     "@types/http-errors": "npm:^2"
     "@types/node": "npm:24.19.5"
-    compromise: "npm:14.21.0"
+    compromise: "npm:14.22.0"
     express: "npm:5.3.0"
     http-errors: "npm:2.0.1"
     redis: "npm:6.4.0"
